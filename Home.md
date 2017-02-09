@@ -25,3 +25,6 @@ Applikationen förutsätter en databas på localhost:3306 som heter weatherstati
 **FLEXBOX:**
 * https://css-tricks.com/snippets/css/a-guide-to-flexbox/
 * http://the-echoplex.net/flexyboxes/
+
+**SUPERAGENT**
+* https://visionmedia.github.io/superagent/
