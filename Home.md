@@ -7,8 +7,8 @@ Applikationen förutsätter en databas på localhost:3306 som heter weatherstati
 ### React
 **Installation (första gången)**
 1. Installera sass
-2. Kör kommandot "npm install" i src/main/js
-3. Kör kommandot "npm run build"
+1. Kör kommandot "npm install" i src/main/js
+1. Kör kommandot "npm run build"
 -
 * För developer mode: Kör kommandot "npm run" i src/main/js.
 * För att bygga: Kör kommandot "npm run build" i src/main/js.
