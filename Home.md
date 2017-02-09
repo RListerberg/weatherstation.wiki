@@ -4,7 +4,7 @@ URL till Trellon: https://trello.com/b/Ro7sDoae/newtonweatherstation
 
 Applikationen förutsätter en databas på localhost:3306 som heter weatherstation, användare weather, password weather
 
-**React:**<br/>
+### React
 * För developer mode: Kör kommandot "npm run" i src/main/js.
 * För att bygga: Kör kommandot "npm run build" i src/main/js.
 
