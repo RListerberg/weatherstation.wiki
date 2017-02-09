@@ -15,7 +15,6 @@ Applikationen förutsätter en databas på localhost:3306 som heter weatherstati
 * För att bygga: Kör kommandot "npm run build" i src/main/js.
 ***
 
-
 ### Info/Guider
 **SCSS/SASS:**
 * http://sass-lang.com/guide
