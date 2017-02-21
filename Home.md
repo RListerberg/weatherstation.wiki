@@ -4,6 +4,17 @@ URL till Trellon: https://trello.com/b/Ro7sDoae/newtonweatherstation
 
 Applikationen förutsätter en databas på localhost:3306 som heter weatherstation, användare weather, password weather
 
+Instruktion till StatisticsController
+url: http://localhost:8080/statistics
+
+Controllern tar in en Page och returnerar per default 50 poster per sida.
+- För att ange hur många poster du vill ha anger du ?size= (http://localhost:8080/statistics?size=500 returnerar 500 poster per sida)
+- För att ange en särskild sida anger du ?page= (http://localhost:8080/statistics?size=3&page=3 returnerar 3 poster per sida och du får sida 4)
+- För att sortera på en kolumn anger du ?sort= (http://localhost:8080/statistics?size=1&sort=temp,desc returnerar 1 post med högst temperatur
+- http://localhost:8080/avg/{fieldName} returnerar en double som representerar medelvärdet av fieldName.
+Exempelvis http://localhost:8080/avg/temp returnerar medelvärdet av alla temperaturer
+
+
 ***
 
 ### React
